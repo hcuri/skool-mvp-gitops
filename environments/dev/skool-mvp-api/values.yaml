@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: hcuri/skool-mvp-api
-  tag: "799b575"
+  tag: "8164fe5"
   pullPolicy: IfNotPresent
 
 service:
